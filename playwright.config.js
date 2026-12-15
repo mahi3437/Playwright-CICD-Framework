@@ -84,7 +84,7 @@ use: {
 
   globalSetup: './hooks/globalSetup.js',
 
-globalTeardown: './hooks/globalTeardown.js',
+globalTeardown: './hooks/globalTearDown.js',
   /* Run your local dev server before starting the tests */
   webServer: {
   command: 'node server.js',
